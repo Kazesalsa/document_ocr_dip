@@ -1,0 +1,11 @@
+# Normalize line endings across Linux/macOS/Windows for 2-student collaboration
+* text=auto eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.toml text eol=lf
+*.txt text eol=lf
+*.ipynb text eol=lf
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pdf binary

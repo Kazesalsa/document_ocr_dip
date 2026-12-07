@@ -1,0 +1,39 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.mypy_cache/
+.ruff_cache/
+
+# Local secrets & IDE settings
+.env
+.env.*
+.vscode/
+.idea/
+
+# Datasets (never commit large images/annotations/archives)
+data/*
+!data/.gitkeep
+
+# Pretrained & fine-tuned model weights
+weights/*
+!weights/.gitkeep
+
+# Generated experiment outputs & figures
+outputs/*
+!outputs/.gitkeep
+
+# Archives & OS junk
+*.zip
+*.tar.gz
+*.rar
+*.7z
+*.log
+.DS_Store
+Thumbs.db
